@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>try{history.scrollRestoration='manual';}catch(e){}</script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Allogene — Off-the-Shelf CAR T, in Motion</title>
+<meta name="description" content="A scroll-driven cinematic journey through Allogene's off-the-shelf AlloCAR T cell therapy — the platform, the pipeline, and the ALPHA3 trial." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ░░ PRELOADER ░░ -->
+<div class="preloader" id="preloader">
+  <div class="preloader__brand">ALLOGENE</div>
+  <div class="preloader__num">AlloCAR&nbsp;T</div>
+  <div class="preloader__bar"><span id="loadBar"></span></div>
+  <div class="preloader__pct"><span id="loadPct">0</span> · entering the bloodstream</div>
+</div>
+
+<!-- ░░ TOP BAR ░░ -->
+<header class="topbar" id="topbar">
+  <a href="#act-blood" class="topbar__logo"><span class="logo-dot"></span>Allogene</a>
+  <nav class="topbar__nav">
+    <a href="science.html">Science</a>
+    <a href="pipeline.html">Pipeline</a>
+    <a href="team.html">Team</a>
+    <a href="news.html">News</a>
+  </nav>
+  <div class="topbar__right">
+    <span class="topbar__ticker">NASDAQ: ALLO</span>
+    <a href="careers.html" class="topbar__cta">Get in touch</a>
+  </div>
+</header>
+
+<!-- ░░ SCROLL PROGRESS ░░ -->
+<div class="scrollbar"><span id="scrollbar"></span></div>
+
+<!-- ░░ CHAPTER INDEX ░░ -->
+<nav class="chapters" id="chapters" aria-label="Chapters">
+  <a href="#act-blood"     class="chapters__dot" data-label="Bloodstream"><span></span></a>
+  <a href="#act-problem"   class="chapters__dot" data-label="The Problem"><span></span></a>
+  <a href="#act-shift"     class="chapters__dot" data-label="The Shift"><span></span></a>
+  <a href="#act-engineer"  class="chapters__dot" data-label="Engineered"><span></span></a>
+  <a href="#act-mechanism" class="chapters__dot" data-label="Mechanism"><span></span></a>
+  <a href="#act-mfg"       class="chapters__dot" data-label="Off-the-shelf"><span></span></a>
+  <a href="#platform"      class="chapters__dot" data-label="Platform"><span></span></a>
+  <a href="#pipeline"      class="chapters__dot" data-label="Pipeline"><span></span></a>
+  <a href="#alpha3"        class="chapters__dot" data-label="ALPHA3"><span></span></a>
+  <a href="#act-mission"   class="chapters__dot" data-label="Mission"><span></span></a>
+</nav>
+
+<!-- ░░ CURSOR GLOW ░░ -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<main>
+
+  <!-- ═══ ACT 1 · BLOODSTREAM (hero) ═══ -->
+  <section class="act" id="act-blood" data-act data-seq="blood" data-count="105" style="--len:5">
+    <div class="act__stage">
+      <canvas class="act__canvas" width="1280" height="720"></canvas>
+      <div class="act__scrim"></div>
+      <div class="act__label">AlloCAR&nbsp;T™ Platform</div>
+      <div class="cap cap--center" data-from="0" data-to="0.24">
+        <p class="eyebrow">NASDAQ: ALLO · South San Francisco, CA</p>
+        <h1 class="bignum">Doing what no<br>CAR&nbsp;T has done before.</h1>
+        <p class="cap__sub">We don't just see the future. <em>We know how to get there.</em></p>
+      </div>
+      <div class="cap cap--center" data-from="0.5" data-to="0.82">
+        <h2 class="statement">Every answer to cancer<br>begins with a single <em>cell.</em></h2>
+      </div>
+    </div>
+    <a href="#act-problem" class="scroll-cue" aria-label="Scroll"><span></span>Scroll</a>
+  </section>
+
+  <!-- ═══ ACT 2 · THE PROBLEM ═══ -->
+  <section class="act" id="act-problem" data-act data-seq="problem" data-count="73" style="--len:4.5">
+    <div class="act__stage">
+      <canvas class="act__canvas" width="1280" height="720"></canvas>
+      <div class="act__scrim act__scrim--strong"></div>
+      <div class="act__label">01 — The Problem</div>
+      <div class="cap cap--center" data-from="0.04" data-to="0.3"><h2 class="statement">Today's CAR&nbsp;T is made from<br>the patient's own cells.</h2></div>
+      <div class="cap cap--center" data-from="0.37" data-to="0.63"><h2 class="statement">Harvested. Engineered. Returned.<br><em>One dose, for one person.</em></h2></div>
+      <div class="cap cap--center" data-from="0.7" data-to="0.95"><h2 class="statement">Weeks of waiting — time the<br>sickest patients don't have.</h2></div>
+    </div>
+  </section>
+
+  <!-- ═══ ACT 3 · THE SHIFT ═══ -->
+  <section class="act" id="act-shift" data-act data-seq="shift" data-count="121" style="--len:4.5">
+    <div class="act__stage">
+      <canvas class="act__canvas" width="1280" height="720"></canvas>
+      <div class="act__scrim act__scrim--left"></div>
+      <div class="act__label">02 — The Shift</div>
+      <div class="cap cap--left" data-from="0.08" data-to="0.92">
+        <p class="eyebrow">Allogeneic by design</p>
+        <h2 class="statement">What if the medicine<br>was <em>already made?</em></h2>
+        <p class="para">One healthy donor. A single manufacturing run with the potential to treat 100+ patients. Made before the diagnosis — not after it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ACT 4 · ENGINEERED ═══ -->
+  <section class="act" id="act-engineer" data-act data-seq="engineer" data-count="73" style="--len:3.5">
+    <div class="act__stage">
+      <canvas class="act__canvas" width="1280" height="720"></canvas>
+      <div class="act__scrim act__scrim--right"></div>
+      <div class="act__label">03 — Engineered</div>
+      <div class="cap cap--right" data-from="0.08" data-to="0.92">
+        <p class="eyebrow">Multiplex gene editing</p>
+        <h2 class="statement">A receptor to find cancer.<br>Edits to work in <em>anyone.</em></h2>
+        <p class="para">A chimeric antigen receptor teaches the cell what to hunt. Multiplex gene edits remove what would make a donor cell get rejected — or attack the host.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ACT 5 · THE MECHANISM (climax + stats) ═══ -->
+  <section class="act" id="act-mechanism" data-act data-seq="attack" data-count="181" style="--len:5">
+    <div class="act__stage">
+      <canvas class="act__canvas" width="1280" height="720"></canvas>
+      <div class="act__scrim act__scrim--strong"></div>
+      <div class="act__label">04 — The Mechanism</div>
+      <div class="cap cap--center" data-from="0.04" data-to="0.42">
+        <h2 class="statement">Find it. Bind it. <em>Finish it.</em></h2>
+      </div>
+      <div class="cap cap--center" data-from="0.5" data-to="0.99" id="mechStats">
+        <h2 class="statement">Engineered to find cancer —<br>and stay long enough to matter.</h2>
+        <div class="stats">
+          <div class="stat"><b><span class="count" data-to="1">0</span></b><span>Healthy donor</span></div>
+          <div class="stat"><b><span class="count" data-to="100">0</span><i>+</i></b><span>Patients per run</span></div>
+          <div class="stat"><b><span class="count" data-to="3">0</span></b><span>Therapeutic areas</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ACT 6 · OFF-THE-SHELF ═══ -->
+  <section class="act" id="act-mfg" data-act data-seq="mfg" data-count="73" style="--len:4">
+    <div class="act__stage">
+      <canvas class="act__canvas" width="1280" height="720"></canvas>
+      <div class="act__scrim act__scrim--bottom"></div>
+      <div class="act__label">05 — Off-the-shelf</div>
+      <div class="cap cap--bottom" data-from="0.08" data-to="0.92">
+        <p class="eyebrow">Ready on demand</p>
+        <h2 class="statement">Made in advance.<br>Ready when the <em>patient</em> is.</h2>
+        <p class="para">Frozen, stored, and waiting — so treatment can begin in days, not weeks.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ INFO · PLATFORM ═══ -->
+  <section class="info" id="platform">
+    <div class="info__wrap">
+      <p class="eyebrow center" data-fade>The AlloCAR&nbsp;T™ Platform</p>
+      <h2 class="info__head" data-fade>Engineered for everyone,<br><em>ready on demand.</em></h2>
+      <p class="info__sub" data-fade>Off-the-shelf allogeneic CAR T — built from healthy donor cells, manufactured at scale, and designed to be given to any eligible patient.</p>
+
+      <div class="cards4">
+        <div class="card" data-fade><span class="card__no">01</span><h3>Access</h3><p>Designed to treat all eligible patients — with the ability to re-dose if needed.</p></div>
+        <div class="card" data-fade><span class="card__no">02</span><h3>Scale</h3><p>A single manufacturing run has the potential to treat <b>100+&nbsp;patients</b>.</p></div>
+        <div class="card" data-fade><span class="card__no">03</span><h3>Speed</h3><p>Off-the-shelf and ready when the patient is — no harvest, no wait, less product variability.</p></div>
+        <div class="card" data-fade><span class="card__no">04</span><h3>Innovation</h3><p>Multiplex gene-engineering and gene-editing, including a proprietary lymphodepletion platform.</p></div>
+      </div>
+
+      <div class="tech" data-fade>
+        <div class="tech__row"><span class="tech__k">Dagger®&nbsp;Technology</span><span class="tech__v">Engineered to reduce or eliminate the need for lymphodepletion</span></div>
+        <div class="tech__row"><span class="tech__k">Foresight&nbsp;CLARITY™</span><span class="tech__v">ctDNA-based MRD test that finds patients likely to relapse</span></div>
+        <div class="tech__row"><span class="tech__k">Multiplex&nbsp;editing</span><span class="tech__v">Edits so a donor cell isn't rejected — and doesn't attack the host</span></div>
+        <div class="tech__row"><span class="tech__k">Scalable&nbsp;manufacturing</span><span class="tech__v">Made in advance, cryopreserved, and ready on demand</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ INFO · PIPELINE ═══ -->
+  <section class="info info--alt" id="pipeline">
+    <div class="info__wrap">
+      <p class="eyebrow center" data-fade>Pipeline</p>
+      <h2 class="info__head" data-fade>Three programs. <em>One platform.</em></h2>
+      <p class="info__sub" data-fade>Blood cancers, solid tumors, and autoimmune disease — advancing across the clinic.</p>
+
+      <div class="pipe">
+        <article class="prog" data-fade>
+          <div class="prog__top"><span class="prog__name">cema-cel</span><span class="prog__target">CD19</span></div>
+          <p class="prog__ind">Large B-cell lymphoma — first-line consolidation</p>
+          <div class="phasebar" data-p="66"><span></span><i class="ph">Ph 1</i><i class="ph">Ph 2</i><i class="ph">Ph 3</i></div>
+          <div class="prog__meta"><span>ALPHA3 · Phase&nbsp;2</span><span class="prog__status on">Now enrolling</span></div>
+          <p class="prog__note">Integrated as a "7th cycle" of first-line therapy, guided by Foresight CLARITY™ MRD.</p>
+        </article>
+        <article class="prog" data-fade>
+          <div class="prog__top"><span class="prog__name">ALLO-316</span><span class="prog__target">CD70</span></div>
+          <p class="prog__ind">Advanced / clear-cell renal cell carcinoma</p>
+          <div class="phasebar" data-p="40"><span></span><i class="ph">Ph 1</i><i class="ph">Ph 2</i><i class="ph">Ph 3</i></div>
+          <div class="prog__meta"><span>TRAVERSE · Phase&nbsp;1</span><span class="prog__status">RMAT designation</span></div>
+          <p class="prog__note">Promising activity shown in metastatic solid tumors — a hard frontier for CAR T.</p>
+        </article>
+        <article class="prog" data-fade>
+          <div class="prog__top"><span class="prog__name">ALLO-329</span><span class="prog__target">CD19 / CD70</span></div>
+          <p class="prog__ind">Autoimmune — lupus, myositis, systemic sclerosis</p>
+          <div class="phasebar" data-p="38"><span></span><i class="ph">Ph 1</i><i class="ph">Ph 2</i><i class="ph">Ph 3</i></div>
+          <div class="prog__meta"><span>RESOLUTION · Phase&nbsp;1</span><span class="prog__status">Fast Track</span></div>
+          <p class="prog__note">Dual CAR T using Dagger® to reduce or eliminate lymphodepletion.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ INFO · ALPHA3 SPOTLIGHT ═══ -->
+  <section class="info info--alpha" id="alpha3">
+    <div class="info__wrap">
+      <p class="eyebrow center" data-fade>Lead Program · ALPHA3</p>
+      <h2 class="info__head" data-fade>Treating lymphoma <em>before</em><br>it comes back.</h2>
+      <p class="info__sub" data-fade>A pivotal Phase 2 trial (N=240) embedding cema-cel into first-line treatment for patients at high risk of relapse — randomized against the current "watch-and-wait" standard of care.</p>
+
+      <div class="stats stats--alpha" data-counts>
+        <div class="stat"><b><span class="count" data-to="60000">0</span><i>+</i></b><span>LBCL patients treated / year (US · EU · UK)</span></div>
+        <div class="stat"><b>1&nbsp;in&nbsp;<span class="count" data-to="3">0</span></b><span>will relapse and need more treatment</span></div>
+        <div class="stat"><b><span class="count" data-to="58.3" data-dec="1">0</span><i>%</i></b><span>MRD clearance with cema-cel vs 16.7% observation</span></div>
+      </div>
+
+      <p class="info__fine" data-fade>Interim futility analysis, 2026. The first prospective trial to use Foresight CLARITY™ MRD technology to guide treatment.</p>
+      <div class="cta-row" data-fade>
+        <a class="btn btn--solid" href="https://allogene.com/alpha3/" target="_blank" rel="noopener">Locate a trial site</a>
+        <a class="btn btn--ghost" href="https://ir.allogene.com/" target="_blank" rel="noopener">Latest data &amp; news</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ACT 7 · MISSION (close / CTA) ═══ -->
+  <section class="act" id="act-mission" data-act data-seq="infusion" data-count="73" style="--len:4">
+    <div class="act__stage">
+      <canvas class="act__canvas" width="1280" height="720"></canvas>
+      <div class="act__scrim act__scrim--strong"></div>
+      <div class="act__label">06 — The Mission</div>
+      <div class="cap cap--center" data-from="0.1" data-to="0.99">
+        <p class="eyebrow">The mission</p>
+        <h2 class="statement">Create and lead the next<br>revolution in <em>cell therapy.</em></h2>
+        <p class="para center">The first allogeneic CAR T (AlloCAR T™) products for blood cancers, solid tumors, and autoimmune disease.</p>
+        <a href="#act-blood" class="btn btn--solid">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__logo"><span class="logo-dot"></span>Allogene</div>
+    <div class="footer__cols">
+      <div class="footer__col"><h4>Company</h4><span>210 E. Grand Avenue</span><span>South San Francisco, CA 94080</span><span>NASDAQ: ALLO</span></div>
+      <div class="footer__col"><h4>Pipeline</h4><span>cema-cel · ALPHA3</span><span>ALLO-316 · TRAVERSE</span><span>ALLO-329 · RESOLUTION</span></div>
+      <div class="footer__col"><h4>Platform</h4><span>AlloCAR T™</span><span>Dagger® Technology</span><span>Foresight CLARITY™</span></div>
+    </div>
+    <div class="footer__meta">
+      <span>Allogeneic by design · Ready on demand</span>
+      <span>Unofficial concept showcase — not affiliated with Allogene Therapeutics. Information drawn from allogene.com; cinematic visuals generated with Higgsfield AI.</span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
